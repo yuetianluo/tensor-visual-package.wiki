@@ -22,7 +22,7 @@ Here are the typical tensor plots you can draw by using this package.
 
 * Figure 5. Tensor Bubble plot
 
-![Tensor Plot 5](https://github.com/yuetianluo/tensor-visual-package/blob/master/image/tensor_visual_tutorial_05.png)
+![Tensor Plot 5](https://github.com/yuetianluo/tensor-visual-package/blob/master/image/tensor_bubble_plot.gif)
 
 
 * Figure 6. Plot matrix in 3-D, example 1
