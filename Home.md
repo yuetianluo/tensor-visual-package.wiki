@@ -34,3 +34,7 @@ Here are the typical tensor plots you can draw by using this package.
 * Figure 7. Plot matrix in 3-D, example 2
 
 ![Tensor Plot 7](https://github.com/yuetianluo/tensor-visual-package/blob/master/image/tensor_visual_tutorial_07.png)
+
+* Figure 8. Tensor decomposition plot
+
+![Tensor Plot 8](https://github.com/yuetianluo/tensor-visual-package/blob/master/image/tensor_visual_tutorial_07.pdf)
